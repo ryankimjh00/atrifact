@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orbit Dash</title>
+    <link rel="stylesheet" href="static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hud" aria-label="게임 상태">
+        <div>
+          <p class="eyebrow">Orbit Dash</p>
+          <h1>별 조각을 모으고 운석을 피하세요</h1>
+        </div>
+        <div class="stats">
+          <span>점수 <strong id="score">0</strong></span>
+          <span>최고 <strong id="best">0</strong></span>
+          <span>생명 <strong id="lives">3</strong></span>
+        </div>
+      </section>
+
+      <section class="game-wrap" aria-label="게임 영역">
+        <canvas id="game" width="960" height="540"></canvas>
+        <div id="overlay" class="overlay">
+          <h2>시작하려면 Space</h2>
+          <p>방향키 또는 WASD로 이동 · 총알은 자동 발사</p>
+          <button id="startButton" type="button">게임 시작</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="static/game.js"></script>
+  </body>
+</html>
